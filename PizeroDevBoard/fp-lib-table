@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "KovboyArcade") (type "KiCad") (uri "${KIPRJMOD}/KovboyArcade.pretty") (options "") (descr "Kovboy Arcade proje footprintleri"))
+)

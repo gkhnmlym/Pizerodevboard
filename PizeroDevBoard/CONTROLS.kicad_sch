@@ -1,0 +1,4467 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d726f657-31a4-5a52-a61f-9618a3c37f91")
+	(paper "A3")
+	(title_block
+		(title "Kontroller, ekran, MPU6050 ve buzzer")
+		(date "2026-12-09")
+		(rev "V1.0")
+		(company "pcbkolay")
+	)
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x04"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x08"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x08"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x08_1_1"
+				(rectangle
+					(start -1.27 8.89)
+					(end 1.27 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Buzzer"
+			(pin_names
+				(offset 0.0254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BZ"
+				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Buzzer"
+				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at -0.635 2.54 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -0.635 2.54 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Buzzer, polarized"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quartz resonator ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Buzzer*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Buzzer_0_1"
+				(polyline
+					(pts
+						(xy -1.651 1.905)
+						(xy -1.143 1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.397 2.159)
+						(xy -1.397 1.651)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 3.175)
+					(mid 3.1612 0)
+					(end 0 -3.175)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.175)
+						(xy 0 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Buzzer_1_1"
+				(pin passive line
+					(at -2.54 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508)
+						(xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508)
+						(xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -1.27 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "D_Small"
+				(at -3.81 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Small_0_1"
+				(polyline
+					(pts
+						(xy -0.762 0)
+						(xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -1.016)
+						(xy -0.762 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.016)
+						(xy -0.762 0)
+						(xy 0.762 1.016)
+						(xy 0.762 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Small_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.778)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.778)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" "R_Small"
+				(at 1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_0_1"
+				(rectangle
+					(start -0.762 1.778)
+					(end 0.762 -1.778)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27)
+						(xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27)
+						(xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:AO3400A"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AO3400A"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "N-Channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AO3400A_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905)
+						(xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0)
+						(xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508)
+						(xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27)
+						(xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778)
+						(xy 3.302 -1.778)
+						(xy 3.302 1.778)
+						(xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0)
+						(xy 2.032 0.381)
+						(xy 2.032 -0.381)
+						(xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54)
+						(xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54)
+						(xy 2.54 0)
+						(xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381)
+						(xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381)
+						(xy 2.921 -0.254)
+						(xy 3.683 -0.254)
+						(xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AO3400A_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "OYUN BUTONLARI  (6x6 SMD E-Switch TL3301, aktif LOW)"
+		(exclude_from_sim no)
+		(at 20 22 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left bottom))
+		(uuid "9c544915-b4ff-56b6-be6b-96c48f45e2f0")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 30.48 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5f0e9954-c749-5616-af5a-5c5c791ab1c5")
+		(property "Reference" "R3"
+			(at 30.48 40.64 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "10k"
+			(at 32.258 40.64 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 30.48 40.64 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 30.48 40.64 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 30.48 40.64 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "c0f4d5f6-2886-590f-b2b0-616dbcf5eefa"))
+		(pin "2" (uuid "da880811-83cc-5839-b453-2502c40d2376"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "R3") (unit 1))))
+	)
+	(wire (pts (xy 30.48 38.1) (xy 30.48 35.56)) (stroke (width 0) (type default)) (uuid "5301cdb8-24f4-5e39-b020-b6868cd77e86"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 30.48 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a1396af6-5deb-5257-a372-34600db59f68")
+		(property "Reference" "#PWR034"
+			(at 30.48 39.37 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+3V3"
+			(at 30.48 32.004 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 30.48 35.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 30.48 35.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 30.48 35.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "c22c4f68-bac7-530b-a810-835ff74ceb32"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR034") (unit 1))))
+	)
+	(wire (pts (xy 30.48 43.18) (xy 30.48 45.72)) (stroke (width 0) (type default)) (uuid "ea81731c-6c53-5d2c-bfad-3c90339b178a"))
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 43.18 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "83376d46-9a0b-5c75-b8ef-09352045a12a")
+		(property "Reference" "C9"
+			(at 43.434 54.102 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10nF"
+			(at 43.434 57.912 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 43.18 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 43.18 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 43.18 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "37ac4d9e-9fc8-55b3-b6db-68fc5d49d8a5"))
+		(pin "2" (uuid "dde997f8-01fe-5276-b60d-e7afd5d12af2"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "C9") (unit 1))))
+	)
+	(wire (pts (xy 43.18 53.34) (xy 43.18 50.8)) (stroke (width 0) (type default)) (uuid "56a5923f-cafe-55e2-bb50-478db70f78a0"))
+	(wire (pts (xy 43.18 58.42) (xy 43.18 60.96)) (stroke (width 0) (type default)) (uuid "b2e78bec-1398-5414-be36-286cc1266e05"))
+	(symbol
+		(lib_id "power:GND")
+		(at 43.18 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "26984bc4-67ae-5c4e-bff8-adacae091a75")
+		(property "Reference" "#PWR035"
+			(at 43.18 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 43.18 64.77 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 43.18 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 43.18 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 43.18 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "13acd118-2f11-500c-897d-ef3a227615fc"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR035") (unit 1))))
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 63.5 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bd2e467a-e3ea-5a0e-8fe0-1d11a0b00a68")
+		(property "Reference" "SW2"
+			(at 64.77 58.42 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "A (ATES)"
+			(at 63.5 62.484 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG"
+			(at 63.5 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 63.5 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 63.5 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "5a5bc276-83d6-5bc2-b55d-d37ff1b2973e"))
+		(pin "2" (uuid "0a0c9b66-b344-5dc1-ab85-c4f3cdd8e385"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "SW2") (unit 1))))
+	)
+	(wire (pts (xy 58.42 60.96) (xy 55.88 60.96)) (stroke (width 0) (type default)) (uuid "99d6c239-1e2e-5147-bea5-5b233f5af24d"))
+	(wire (pts (xy 68.58 60.96) (xy 71.12 60.96)) (stroke (width 0) (type default)) (uuid "4545a3dd-c5d1-5597-8855-aa8bfde61882"))
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "55c2f138-350a-5cfe-a5d6-1f3e4e49f5ab")
+		(property "Reference" "#PWR036"
+			(at 77.47 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 74.93 60.96 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 71.12 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 71.12 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "b242b0fc-e8dd-5221-b036-371614545a39"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR036") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 93.98 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dc65beed-e612-5c99-b7b3-d8685129a94a")
+		(property "Reference" "R4"
+			(at 93.98 40.64 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "10k"
+			(at 95.758 40.64 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 93.98 40.64 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 93.98 40.64 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 93.98 40.64 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "bd84306c-457a-5534-bdbd-7892bf42bc8f"))
+		(pin "2" (uuid "7115d421-64ef-54f5-bd17-9414927aa9a1"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "R4") (unit 1))))
+	)
+	(wire (pts (xy 93.98 38.1) (xy 93.98 35.56)) (stroke (width 0) (type default)) (uuid "723b4c29-0277-583e-869e-a0524c6f4e3b"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 93.98 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "2f1efa3d-70b9-5bc8-a8f8-2f40b27510cd")
+		(property "Reference" "#PWR037"
+			(at 93.98 39.37 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+3V3"
+			(at 93.98 32.004 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 93.98 35.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 93.98 35.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 93.98 35.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "00e40ee0-c97c-55ea-9fa1-e3d6e5a62e74"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR037") (unit 1))))
+	)
+	(wire (pts (xy 93.98 43.18) (xy 93.98 45.72)) (stroke (width 0) (type default)) (uuid "cb586287-e50b-5aa0-a748-2a212d219acb"))
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 109.22 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2aaad4b4-b67e-5ef3-a1e6-732675de52df")
+		(property "Reference" "C10"
+			(at 109.474 54.102 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10nF"
+			(at 109.474 57.912 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 109.22 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 109.22 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 109.22 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "f824b7fe-1935-51ed-aead-4953fdfdcf83"))
+		(pin "2" (uuid "81b12383-3f9d-5ded-b3da-3956df644e08"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "C10") (unit 1))))
+	)
+	(wire (pts (xy 109.22 53.34) (xy 109.22 50.8)) (stroke (width 0) (type default)) (uuid "817ce893-5a38-5c60-9314-d9a38a990aad"))
+	(wire (pts (xy 109.22 58.42) (xy 109.22 60.96)) (stroke (width 0) (type default)) (uuid "7a236866-962e-5f52-8e2d-639721c1cb43"))
+	(symbol
+		(lib_id "power:GND")
+		(at 109.22 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "8ce33876-c6c9-576e-92be-a40bd6bdec73")
+		(property "Reference" "#PWR038"
+			(at 109.22 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 109.22 64.77 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 109.22 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 109.22 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "ff599ec2-867a-5495-9f8b-67d7ad796585"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR038") (unit 1))))
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 127 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "54b8db25-fb44-509a-9e4a-d91cc96a7f29")
+		(property "Reference" "SW3"
+			(at 128.27 58.42 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "B / BOOT"
+			(at 127 62.484 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG"
+			(at 127 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 127 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 127 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "12863407-a28e-57ae-859d-d529f8e4c675"))
+		(pin "2" (uuid "b81a1c1e-dc18-5ee9-856f-1398d3890943"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "SW3") (unit 1))))
+	)
+	(wire (pts (xy 121.92 60.96) (xy 119.38 60.96)) (stroke (width 0) (type default)) (uuid "d83d1f52-854c-5608-a7e0-3aa0d3f6aacf"))
+	(wire (pts (xy 132.08 60.96) (xy 134.62 60.96)) (stroke (width 0) (type default)) (uuid "05f568f6-2fb5-5bab-8a6e-f29ff597c479"))
+	(symbol
+		(lib_id "power:GND")
+		(at 134.62 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1c2cf6f4-1628-5d16-90f7-52f126feb91b")
+		(property "Reference" "#PWR039"
+			(at 140.97 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 138.43 60.96 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 134.62 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 134.62 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 134.62 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "9e15c714-f502-5e2f-a3ad-89d263dcca45"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR039") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 160.02 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7dfedf23-4527-5471-89a4-fbeb6bc46105")
+		(property "Reference" "R5"
+			(at 160.02 40.64 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "10k"
+			(at 161.798 40.64 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 160.02 40.64 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 160.02 40.64 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 160.02 40.64 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "d36a841b-5abe-56ea-b348-f70713b5c37a"))
+		(pin "2" (uuid "a728c981-a827-5f9e-9fa8-7984bf5459de"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "R5") (unit 1))))
+	)
+	(wire (pts (xy 160.02 38.1) (xy 160.02 35.56)) (stroke (width 0) (type default)) (uuid "2bf266ff-991d-5823-aa4b-c1dba22877e5"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 160.02 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "2a61c601-660c-5945-a93d-10a2ef4f7625")
+		(property "Reference" "#PWR040"
+			(at 160.02 39.37 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+3V3"
+			(at 160.02 32.004 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 160.02 35.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 160.02 35.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 160.02 35.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "9021c274-2cee-5a84-8e89-a04902e0edbf"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR040") (unit 1))))
+	)
+	(wire (pts (xy 160.02 43.18) (xy 160.02 45.72)) (stroke (width 0) (type default)) (uuid "f3079081-f47f-55bc-be51-f36b210e515c"))
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 172.72 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "05a6d076-d262-59b6-a96c-8d06abcfee8b")
+		(property "Reference" "C11"
+			(at 172.974 54.102 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10nF"
+			(at 172.974 57.912 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 172.72 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 172.72 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 172.72 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "bf0aa1ac-0803-54f9-bd54-a5c98e12d4c8"))
+		(pin "2" (uuid "43dbea23-c56e-555e-b6f0-7f985aa28779"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "C11") (unit 1))))
+	)
+	(wire (pts (xy 172.72 53.34) (xy 172.72 50.8)) (stroke (width 0) (type default)) (uuid "bcf00413-6086-5f95-983b-33d643260d46"))
+	(wire (pts (xy 172.72 58.42) (xy 172.72 60.96)) (stroke (width 0) (type default)) (uuid "4b7602e2-c247-5be1-9c5a-d9d18095a7d4"))
+	(symbol
+		(lib_id "power:GND")
+		(at 172.72 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1b8b87d0-ce14-5c4b-a69d-1247fab9a87a")
+		(property "Reference" "#PWR041"
+			(at 172.72 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 172.72 64.77 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 172.72 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 172.72 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 172.72 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "44f3f602-f251-542a-a7a2-7b54be04be4a"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR041") (unit 1))))
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 193.04 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c564cd4d-fd50-5fde-8b20-22723846b5eb")
+		(property "Reference" "SW4"
+			(at 194.31 58.42 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "START"
+			(at 193.04 62.484 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG"
+			(at 193.04 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 193.04 55.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 193.04 60.96 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "f5a23e3a-72f9-5ac5-864c-fdfa95309df4"))
+		(pin "2" (uuid "dac28c0d-7207-512f-b901-c6468548b814"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "SW4") (unit 1))))
+	)
+	(wire (pts (xy 187.96 60.96) (xy 185.42 60.96)) (stroke (width 0) (type default)) (uuid "875fd6b8-f076-5190-a182-7f4849a2af85"))
+	(wire (pts (xy 198.12 60.96) (xy 200.66 60.96)) (stroke (width 0) (type default)) (uuid "8f5438da-6785-5aa1-adad-5babad0cd906"))
+	(symbol
+		(lib_id "power:GND")
+		(at 200.66 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "92f54411-dffd-55cf-9817-50ed188155ac")
+		(property "Reference" "#PWR042"
+			(at 207.01 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 204.47 60.96 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 200.66 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 200.66 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 200.66 60.96 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "32b94a40-c3fe-59d3-96ba-3917292d5163"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR042") (unit 1))))
+	)
+	(text "JOYSTICK HW-504  (3V3 ile beslenir -> ADC 0-3.3V)"
+		(exclude_from_sim no)
+		(at 20 90 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left bottom))
+		(uuid "10ecbd8e-82d7-5b74-a0c2-c9ba1d73eab1")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 40.64 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4695e181-dc4d-5935-8cb1-40ed2bc226e2")
+		(property "Reference" "J3"
+			(at 40.64 106.68 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "HW-504"
+			(at 40.64 121.92 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical"
+			(at 40.64 114.3 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 40.64 114.3 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 40.64 114.3 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "a7928639-4bb4-5755-8d5c-d30e78ecb91a"))
+		(pin "2" (uuid "02e58425-8bfe-5ce2-a121-5999c9de53e2"))
+		(pin "3" (uuid "5730aac6-11cd-517f-84b5-69fb3b04b5a9"))
+		(pin "4" (uuid "11c8389f-19b0-54ce-b2cd-9ec84e5dcd6d"))
+		(pin "5" (uuid "068c583c-0349-50d5-9765-672ac314ca08"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "J3") (unit 1))))
+	)
+	(wire (pts (xy 35.56 109.22) (xy 33.02 109.22)) (stroke (width 0) (type default)) (uuid "019dd569-5313-5849-a1b6-e70908a7f909"))
+	(symbol
+		(lib_id "power:GND")
+		(at 33.02 109.22 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "d4a6b767-6876-506b-b7a9-472171d56edf")
+		(property "Reference" "#PWR043"
+			(at 26.67 109.22 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 29.21 109.22 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 33.02 109.22 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 33.02 109.22 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 33.02 109.22 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "fdff74a7-48a4-5765-b362-4564cbe96421"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR043") (unit 1))))
+	)
+	(wire (pts (xy 35.56 111.76) (xy 33.02 111.76)) (stroke (width 0) (type default)) (uuid "57f9f777-d8b9-5bab-95b7-41a215c29a1e"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 33.02 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b076ce08-0570-5ea5-b00f-cecbe701f529")
+		(property "Reference" "#PWR044"
+			(at 36.83 111.76 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+3V3"
+			(at 29.464 111.76 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 33.02 111.76 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 33.02 111.76 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 33.02 111.76 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "377b7328-2ad2-55a0-8591-91a02282bd71"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR044") (unit 1))))
+	)
+	(wire (pts (xy 35.56 114.3) (xy 33.02 114.3)) (stroke (width 0) (type default)) (uuid "41018630-0229-527d-8474-2d3986c21c35"))
+	(wire (pts (xy 35.56 116.84) (xy 33.02 116.84)) (stroke (width 0) (type default)) (uuid "f8ec6fc8-97a3-54c9-b8f2-ecc8eb6e0aa4"))
+	(wire (pts (xy 35.56 119.38) (xy 33.02 119.38)) (stroke (width 0) (type default)) (uuid "84fb642b-7704-5685-8cb4-942e81c42cae"))
+	(text "1 GND  2 +5V(3V3)  3 VRx  4 VRy  5 SW"
+		(exclude_from_sim no)
+		(at 25 132 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "a1a47fbd-5f72-520a-acb9-cf6dd8d779ae")
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 78.74 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "235fafdd-b1ba-55f3-9267-0eb12c9f59f0")
+		(property "Reference" "C12"
+			(at 78.994 112.522 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 78.994 116.332 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 78.74 114.3 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 78.74 114.3 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 78.74 114.3 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "13462399-7f68-5514-ad40-084f20ea1716"))
+		(pin "2" (uuid "ed6ba52d-1856-52b0-90dd-598c0fa3ad43"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "C12") (unit 1))))
+	)
+	(wire (pts (xy 78.74 111.76) (xy 78.74 109.22)) (stroke (width 0) (type default)) (uuid "583afa72-6f1a-59b6-854a-58656871c33f"))
+	(wire (pts (xy 78.74 116.84) (xy 78.74 119.38)) (stroke (width 0) (type default)) (uuid "1ff4f971-969b-5285-903f-10d52feaea2b"))
+	(symbol
+		(lib_id "power:GND")
+		(at 78.74 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "f09d74da-8c65-5341-b7da-025af3607e26")
+		(property "Reference" "#PWR045"
+			(at 78.74 125.73 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 78.74 123.19 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 78.74 119.38 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 78.74 119.38 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 78.74 119.38 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "6cf7c1f0-ff40-5cfd-824d-af6d1787433e"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR045") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 93.98 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e417d84e-21e5-5277-a8b3-0b1bd10434b1")
+		(property "Reference" "C13"
+			(at 94.234 112.522 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 94.234 116.332 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 93.98 114.3 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "cd712be4-235c-5489-bf09-9172556024df"))
+		(pin "2" (uuid "0e5e68eb-e825-5565-8adf-5815a31d9a27"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "C13") (unit 1))))
+	)
+	(wire (pts (xy 93.98 111.76) (xy 93.98 109.22)) (stroke (width 0) (type default)) (uuid "61294671-235f-5064-8f3a-6574ff4e5d54"))
+	(wire (pts (xy 93.98 116.84) (xy 93.98 119.38)) (stroke (width 0) (type default)) (uuid "533bdea8-85af-565e-a7f5-60d4599a5c92"))
+	(symbol
+		(lib_id "power:GND")
+		(at 93.98 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6ddba88d-0944-52cb-9be2-90e6fea85fe9")
+		(property "Reference" "#PWR046"
+			(at 93.98 125.73 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 93.98 123.19 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 93.98 119.38 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 93.98 119.38 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 93.98 119.38 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "7bf07315-35a2-5840-b743-b726b63b40c9"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR046") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 111.76 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "acd99c35-564e-5e7f-b5dd-01cc11d30316")
+		(property "Reference" "R6"
+			(at 111.76 111.76 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "10k"
+			(at 113.538 111.76 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 111.76 111.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 111.76 111.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 111.76 111.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "963ef5a3-91b0-5ff3-9916-f8db9f483928"))
+		(pin "2" (uuid "900e06a2-4a5b-515e-a71c-97f0a778c43e"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "R6") (unit 1))))
+	)
+	(wire (pts (xy 111.76 109.22) (xy 111.76 106.68)) (stroke (width 0) (type default)) (uuid "216e45f5-e59c-55c3-ab64-ca2e60e6771c"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 111.76 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "2f87654b-b82f-5c4b-9508-270a38fff249")
+		(property "Reference" "#PWR047"
+			(at 111.76 110.49 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+3V3"
+			(at 111.76 103.124 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 111.76 106.68 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 111.76 106.68 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 111.76 106.68 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "c7d46411-c1b2-5cad-a798-1525d54255ff"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR047") (unit 1))))
+	)
+	(wire (pts (xy 111.76 114.3) (xy 111.76 116.84)) (stroke (width 0) (type default)) (uuid "77210541-5f0d-52d0-b8cb-8f5eb578f751"))
+	(text "OLED SSD1306 0.96\" (tek renk, I2C 0x3C)"
+		(exclude_from_sim no)
+		(at 180 90 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left bottom))
+		(uuid "bb5a798b-2c6e-5f17-8448-398de3f01592")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 200.66 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "163ad0fb-0800-57f6-bca3-85926b1fa4ac")
+		(property "Reference" "J4"
+			(at 200.66 106.68 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "OLED SSD1306"
+			(at 200.66 119.38 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+			(at 200.66 111.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 200.66 111.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 200.66 111.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "ee851ddd-2e2b-53f1-98a6-8f4179e0f795"))
+		(pin "2" (uuid "a9cf347c-f760-5fa9-8dfc-8f5e0f5af9b4"))
+		(pin "3" (uuid "c669b2d0-3d82-5d2c-bb55-963ddd92e1a7"))
+		(pin "4" (uuid "920ed3a9-2775-5ec6-94f7-574d301b4e3b"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "J4") (unit 1))))
+	)
+	(wire (pts (xy 195.58 109.22) (xy 193.04 109.22)) (stroke (width 0) (type default)) (uuid "5f34667a-62f6-5303-8dea-b359ce746371"))
+	(symbol
+		(lib_id "power:GND")
+		(at 193.04 109.22 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "63d648c5-2e71-56f1-914c-57810b7017c0")
+		(property "Reference" "#PWR048"
+			(at 186.69 109.22 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 189.23 109.22 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 193.04 109.22 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 193.04 109.22 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 193.04 109.22 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "41ece3a5-a6c7-55f9-a659-9742845505e0"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR048") (unit 1))))
+	)
+	(wire (pts (xy 195.58 111.76) (xy 193.04 111.76)) (stroke (width 0) (type default)) (uuid "7c1fbb07-bdc9-5418-8892-bb2695957c97"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 193.04 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "8687baa9-4c19-5e9b-b00c-bf50652e6a8d")
+		(property "Reference" "#PWR049"
+			(at 196.85 111.76 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+3V3"
+			(at 189.484 111.76 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 193.04 111.76 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 193.04 111.76 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 193.04 111.76 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "76fb5524-0c2f-5ad8-9df2-2d84308ed8ef"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR049") (unit 1))))
+	)
+	(wire (pts (xy 195.58 114.3) (xy 193.04 114.3)) (stroke (width 0) (type default)) (uuid "10eb3e95-7d22-5a8d-be61-0db4a4a66fa0"))
+	(wire (pts (xy 195.58 116.84) (xy 193.04 116.84)) (stroke (width 0) (type default)) (uuid "5c283c6b-0f65-59d3-adfa-339263e857e3"))
+	(text "1 GND  2 VCC  3 SCL  4 SDA"
+		(exclude_from_sim no)
+		(at 185 125 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "36a4f0d3-c1e7-52fa-ae72-8da2e8d2ba47")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 238.76 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5b696fe6-947b-5f69-b427-926d1b5f5490")
+		(property "Reference" "R7"
+			(at 238.76 109.22 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "4k7"
+			(at 240.538 109.22 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 238.76 109.22 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 238.76 109.22 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 238.76 109.22 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "d72abb1f-cf02-5db6-bfae-017540c01c14"))
+		(pin "2" (uuid "4a0afa96-c61f-5747-9d9d-4802d175be5b"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "R7") (unit 1))))
+	)
+	(wire (pts (xy 238.76 106.68) (xy 238.76 104.14)) (stroke (width 0) (type default)) (uuid "aecd1fae-a9db-50f9-80a1-6ef6471cdc08"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 238.76 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "5314716e-4b9d-577c-b99a-e7f2a9f53d34")
+		(property "Reference" "#PWR050"
+			(at 238.76 107.95 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+3V3"
+			(at 238.76 100.584 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 238.76 104.14 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 238.76 104.14 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 238.76 104.14 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "2e54724f-677c-5f5c-af34-531daeae5027"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR050") (unit 1))))
+	)
+	(wire (pts (xy 238.76 111.76) (xy 238.76 114.3)) (stroke (width 0) (type default)) (uuid "c4f4e3fa-ed40-514b-a053-c1a1db8c85ff"))
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 254 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2086dfd2-9b0c-5b34-901b-138385b3fb94")
+		(property "Reference" "R8"
+			(at 254 109.22 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "4k7"
+			(at 255.778 109.22 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 254 109.22 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 254 109.22 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 254 109.22 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "e85ca24d-c0ff-511a-aecd-397b4b2f666d"))
+		(pin "2" (uuid "8dadbf99-9760-5fb7-8bf5-34c400a50cd3"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "R8") (unit 1))))
+	)
+	(wire (pts (xy 254 106.68) (xy 254 104.14)) (stroke (width 0) (type default)) (uuid "ee5bd226-9575-531b-8071-c3d546047a7a"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 254 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b209908c-013e-5a3a-9b6e-bba01912acf1")
+		(property "Reference" "#PWR051"
+			(at 254 107.95 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+3V3"
+			(at 254 100.584 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 254 104.14 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 254 104.14 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 254 104.14 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "6c3450f5-b9f6-5c48-b1ba-0c83e95925b5"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR051") (unit 1))))
+	)
+	(wire (pts (xy 254 111.76) (xy 254 114.3)) (stroke (width 0) (type default)) (uuid "9e4ea4f1-57a4-543f-a82e-809a5eae4889"))
+	(text "I2C pull-up (moduller uzerinde varsa takilmayabilir)"
+		(exclude_from_sim no)
+		(at 225 125 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "055896e1-733a-59e2-bc86-088601c79bad")
+	)
+	(text "MPU6050 GY-521 (I2C 0x68, gyro oyunlari)"
+		(exclude_from_sim no)
+		(at 20 155 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left bottom))
+		(uuid "7b7e036a-96f3-5bf9-a579-18af8a977f98")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x08")
+		(at 40.64 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7bc360e2-33ae-5ab1-8240-a7096b690b23")
+		(property "Reference" "J5"
+			(at 40.64 175.26 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GY-521 MPU6050"
+			(at 40.64 198.12 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
+			(at 40.64 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 40.64 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 40.64 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "fb326c35-de25-578c-b476-f363ceca3d48"))
+		(pin "2" (uuid "c3b0c8f7-9bb1-5579-a42d-f35fb0ff33fa"))
+		(pin "3" (uuid "648f7ade-c3af-54eb-90c7-d0280f1ac26f"))
+		(pin "4" (uuid "8aab4074-841f-5b2e-936c-f09cfa38b2e6"))
+		(pin "5" (uuid "89bf5314-b6b0-5d01-8ff9-5b889c750eec"))
+		(pin "6" (uuid "5d53de1b-6992-56a8-a62e-4280f3e2d096"))
+		(pin "7" (uuid "59272cf1-df2c-5eae-9101-7b8f074f004b"))
+		(pin "8" (uuid "ba140090-4280-5084-967d-62af388bb5c5"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "J5") (unit 1))))
+	)
+	(wire (pts (xy 35.56 177.8) (xy 33.02 177.8)) (stroke (width 0) (type default)) (uuid "c9f191c1-d181-56c6-889c-06410d362649"))
+	(symbol
+		(lib_id "power:+5V")
+		(at 33.02 177.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3167f454-247c-54c4-9381-4e46e1c97fd6")
+		(property "Reference" "#PWR052"
+			(at 36.83 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+5V"
+			(at 29.464 177.8 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 33.02 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 33.02 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 33.02 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "068881ec-af0f-53bf-bb0b-47fa1d6f492a"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR052") (unit 1))))
+	)
+	(wire (pts (xy 35.56 180.34) (xy 33.02 180.34)) (stroke (width 0) (type default)) (uuid "5816c001-c5dc-54ab-bf75-a3dbabe5a1b3"))
+	(symbol
+		(lib_id "power:GND")
+		(at 33.02 180.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e5e42dda-aa72-5d74-9ca8-bfb0326bba8e")
+		(property "Reference" "#PWR053"
+			(at 26.67 180.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 29.21 180.34 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 33.02 180.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 33.02 180.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 33.02 180.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "238b86c9-42b7-59a6-b902-d52388dd198c"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR053") (unit 1))))
+	)
+	(wire (pts (xy 35.56 182.88) (xy 33.02 182.88)) (stroke (width 0) (type default)) (uuid "f3707d41-5d9b-56a5-a072-1af4b5600b9e"))
+	(wire (pts (xy 35.56 185.42) (xy 33.02 185.42)) (stroke (width 0) (type default)) (uuid "f166f23d-dc50-558d-9e7e-c5bc9d4aa41d"))
+	(no_connect (at 35.56 187.96) (uuid "037b78a6-2768-5bd4-8a13-acc8f0b9a6c2"))
+	(no_connect (at 35.56 190.5) (uuid "082007ab-ae70-5b51-9ba0-dfe1d26e55a2"))
+	(wire (pts (xy 35.56 193.04) (xy 33.02 193.04)) (stroke (width 0) (type default)) (uuid "2349c076-e5aa-5ce6-b0c4-43c376623f3b"))
+	(symbol
+		(lib_id "power:GND")
+		(at 33.02 193.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a6ce6dd7-642f-5996-805a-ca37339be55c")
+		(property "Reference" "#PWR054"
+			(at 26.67 193.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 29.21 193.04 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 33.02 193.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 33.02 193.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 33.02 193.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "3dcbe775-2456-5765-ab57-4f5ded549e7e"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR054") (unit 1))))
+	)
+	(wire (pts (xy 35.56 195.58) (xy 33.02 195.58)) (stroke (width 0) (type default)) (uuid "2887f852-85f4-5708-9459-8ad90d5c6e9d"))
+	(text "1 VCC  2 GND  3 SCL  4 SDA  5 XDA  6 XCL  7 AD0  8 INT"
+		(exclude_from_sim no)
+		(at 25 205 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6e58d0ef-5679-527c-8bc2-faf68fecd833")
+	)
+	(text "BUZZER (pasif 12mm, 5V, PWM ile melodi)"
+		(exclude_from_sim no)
+		(at 180 155 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left bottom))
+		(uuid "95e4df0e-31c3-56f6-8836-cac3f6095907")
+	)
+	(symbol
+		(lib_id "Device:Buzzer")
+		(at 210.82 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2cd610cf-8c90-5284-a1df-3cf007689815")
+		(property "Reference" "BZ1"
+			(at 214.63 179.07 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BUZZER 12mm"
+			(at 214.63 181.61 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Buzzer_Beeper:Buzzer_12x9.5RM7.6"
+			(at 210.185 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 210.185 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Buzzer, polarized"
+			(at 210.82 180.34 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "0971b12c-60ec-5ec4-b6d6-8a1c95d7eeb2"))
+		(pin "2" (uuid "f5015411-6ea8-5bcd-90bb-7445894a5ed0"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "BZ1") (unit 1))))
+	)
+	(wire (pts (xy 208.28 177.8) (xy 205.74 177.8)) (stroke (width 0) (type default)) (uuid "60d9f0f9-7063-58cd-b443-89273dc1502b"))
+	(symbol
+		(lib_id "power:+5V")
+		(at 205.74 177.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c720e846-fbe7-561f-bac0-43e7bc6daaa9")
+		(property "Reference" "#PWR055"
+			(at 209.55 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+5V"
+			(at 202.184 177.8 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 205.74 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 205.74 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 205.74 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "9da90446-0954-5c16-808d-324ca98fd623"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR055") (unit 1))))
+	)
+	(wire (pts (xy 208.28 182.88) (xy 205.74 182.88)) (stroke (width 0) (type default)) (uuid "4c400aca-fa55-5f17-8e9c-9821adb1b18b"))
+	(symbol
+		(lib_id "Device:D_Small")
+		(at 238.76 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9c975266-3d88-535d-b254-cea951e32e8b")
+		(property "Reference" "D2"
+			(at 237.49 173.228 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1N4148W"
+			(at 234.95 177.292 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 238.76 175.26 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 238.76 175.26 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Diode, small symbol"
+			(at 238.76 175.26 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "12cb28e1-1ce3-5b20-a55d-da342d50378f"))
+		(pin "2" (uuid "18adb902-63f2-5936-923c-aa036bec98f7"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "D2") (unit 1))))
+	)
+	(wire (pts (xy 236.22 175.26) (xy 233.68 175.26)) (stroke (width 0) (type default)) (uuid "c74b23a7-36a5-593f-b452-6ed83e44dc2d"))
+	(symbol
+		(lib_id "power:+5V")
+		(at 233.68 175.26 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "70d121e8-5d2b-5c70-850b-c355384d179b")
+		(property "Reference" "#PWR056"
+			(at 237.49 175.26 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "+5V"
+			(at 230.124 175.26 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 233.68 175.26 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 233.68 175.26 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 233.68 175.26 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "ed00b15e-b5ad-536d-a784-24d9b8271e52"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR056") (unit 1))))
+	)
+	(wire (pts (xy 241.3 175.26) (xy 243.84 175.26)) (stroke (width 0) (type default)) (uuid "519f4c0e-441b-533e-b6e9-b5f3a52d5561"))
+	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 226.06 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "69f4983d-361a-5a86-8540-db20d0595325")
+		(property "Reference" "Q1"
+			(at 231.14 203.835 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "AO3400A"
+			(at 231.14 205.74 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 231.14 207.645 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+			(at 231.14 209.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+			(at 226.06 205.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "4c8096b4-bb47-53af-a071-0341de3ff086"))
+		(pin "2" (uuid "41629108-e42c-5633-9b09-cc9b98cf3c95"))
+		(pin "3" (uuid "df3aff46-f277-5a39-bd63-08ba11d4f101"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "Q1") (unit 1))))
+	)
+	(wire (pts (xy 220.98 205.74) (xy 218.44 205.74)) (stroke (width 0) (type default)) (uuid "558527c8-a5c6-541d-953b-4be48245ade3"))
+	(wire (pts (xy 228.6 210.82) (xy 228.6 213.36)) (stroke (width 0) (type default)) (uuid "1a1c6abc-03cf-50c1-ab6a-47f0f425e937"))
+	(symbol
+		(lib_id "power:GND")
+		(at 228.6 213.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "92486009-55bd-5764-98f4-243e5c4fc5d7")
+		(property "Reference" "#PWR057"
+			(at 228.6 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 228.6 217.17 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 228.6 213.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 228.6 213.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 228.6 213.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "b56a214b-c678-57e6-8e37-6e54233abff0"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR057") (unit 1))))
+	)
+	(wire (pts (xy 228.6 200.66) (xy 228.6 198.12)) (stroke (width 0) (type default)) (uuid "2ae5a8aa-4dd3-5d87-8bac-79048a7f258e"))
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 190.5 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9e9cd15e-60cc-500b-bef8-72669e87dfec")
+		(property "Reference" "R9"
+			(at 190.5 205.74 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100R"
+			(at 192.278 205.74 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 190.5 205.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 190.5 205.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 190.5 205.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "1ad440f8-f278-5e9a-ada8-3db05ff09dcb"))
+		(pin "2" (uuid "b4fb0af3-e52e-53ed-811f-78541463fe08"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "R9") (unit 1))))
+	)
+	(wire (pts (xy 190.5 203.2) (xy 190.5 200.66)) (stroke (width 0) (type default)) (uuid "282e0435-a4ea-53b1-a260-aca9c6e6ceff"))
+	(wire (pts (xy 190.5 208.28) (xy 190.5 210.82)) (stroke (width 0) (type default)) (uuid "82722fc3-4241-5104-8e78-b74ad2bd64d9"))
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 205.74 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6262c470-9d0b-5d0f-b462-d225fc00d9ce")
+		(property "Reference" "R10"
+			(at 205.74 220.98 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "100k"
+			(at 207.518 220.98 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 205.74 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 205.74 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 205.74 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "916ef273-2614-5d36-a0e9-77942332b396"))
+		(pin "2" (uuid "df8a390c-fd8f-51c1-9bd3-2cd99e8fe058"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "R10") (unit 1))))
+	)
+	(wire (pts (xy 205.74 218.44) (xy 205.74 215.9)) (stroke (width 0) (type default)) (uuid "97fc87cc-7e22-5ae2-8656-066193b97813"))
+	(wire (pts (xy 205.74 223.52) (xy 205.74 226.06)) (stroke (width 0) (type default)) (uuid "7337289f-d8c2-5ce1-90a4-623209450517"))
+	(symbol
+		(lib_id "power:GND")
+		(at 205.74 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "031a7710-8235-577f-8c58-b12543d225b4")
+		(property "Reference" "#PWR058"
+			(at 205.74 232.41 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 205.74 229.87 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 205.74 226.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 205.74 226.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 205.74 226.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "585290f3-237a-540c-98ec-d94f55eacf2d"))
+		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/d726f657-31a4-5a52-a61f-9618a3c37f91" (reference "#PWR058") (unit 1))))
+	)
+	(global_label "BTN_A"
+		(shape bidirectional)
+		(at 30.48 45.72 270)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "268e7fcc-50d2-5e9c-bfc4-550b281307a3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 30.48 45.72 270) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "BTN_A"
+		(shape bidirectional)
+		(at 43.18 50.8 90)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "d1959da4-cc49-5007-a379-110adf57347f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 43.18 50.8 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+	)
+	(global_label "BTN_A"
+		(shape bidirectional)
+		(at 55.88 60.96 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "3f5844a7-8927-5da1-97c4-0fe1c00d036f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 55.88 60.96 180) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "BTN_B"
+		(shape bidirectional)
+		(at 93.98 45.72 270)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "6731b9cd-9a98-519d-a965-d22a3f73de95")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 93.98 45.72 270) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "BTN_B"
+		(shape bidirectional)
+		(at 109.22 50.8 90)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "ebf37289-360a-52e8-afae-3bc3830a5222")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 109.22 50.8 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+	)
+	(global_label "BTN_B"
+		(shape bidirectional)
+		(at 119.38 60.96 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "751b78b4-d0ff-52dc-a62f-26f848c68481")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 119.38 60.96 180) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "BTN_START"
+		(shape bidirectional)
+		(at 160.02 45.72 270)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "88ab834e-46f3-5289-81ac-4ee405f5c313")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 160.02 45.72 270) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "BTN_START"
+		(shape bidirectional)
+		(at 172.72 50.8 90)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "94bdba7c-5fad-5f59-8dc6-259afae75dc8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 172.72 50.8 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+	)
+	(global_label "BTN_START"
+		(shape bidirectional)
+		(at 185.42 60.96 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "cc6b401a-10c9-5672-992f-f4a9b18679c3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 185.42 60.96 180) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "JOY_X"
+		(shape bidirectional)
+		(at 33.02 114.3 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "3b195c0b-eebe-56f1-8843-21ee15027ea9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 114.3 180) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "JOY_X"
+		(shape bidirectional)
+		(at 78.74 109.22 90)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "1d2ca448-a788-5aac-9360-409a8e346686")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 78.74 109.22 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+	)
+	(global_label "JOY_Y"
+		(shape bidirectional)
+		(at 33.02 116.84 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "773edf81-d965-58d7-ba33-d82032005ca7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 116.84 180) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "JOY_Y"
+		(shape bidirectional)
+		(at 93.98 109.22 90)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "37be8478-91ef-5e6a-9da7-400deed962da")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 93.98 109.22 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+	)
+	(global_label "JOY_SW"
+		(shape bidirectional)
+		(at 33.02 119.38 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "4f0dd5d4-2b35-50c2-9bed-08a9343ef78e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 119.38 180) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "JOY_SW"
+		(shape bidirectional)
+		(at 111.76 116.84 270)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "5ca13e07-a071-5b6c-a02a-86af80e3f971")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 111.76 116.84 270) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "I2C_SCL"
+		(shape bidirectional)
+		(at 193.04 114.3 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "d82de4e3-b200-54fb-a357-82f8ae5ad16f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 193.04 114.3 180) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "I2C_SCL"
+		(shape bidirectional)
+		(at 254 114.3 270)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "40561851-d4fa-5f3e-aa4a-34d797945a44")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 254 114.3 270) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "I2C_SCL"
+		(shape bidirectional)
+		(at 33.02 182.88 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "95e0e407-e54d-5c3d-ab62-e9bd852bd5e5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 182.88 180) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "I2C_SDA"
+		(shape bidirectional)
+		(at 193.04 116.84 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "20fab173-f42c-597c-85da-ebfd08357e6a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 193.04 116.84 180) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "I2C_SDA"
+		(shape bidirectional)
+		(at 238.76 114.3 270)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "20fb0c9a-fadb-5b52-befb-aa20e7be22f9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 238.76 114.3 270) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "I2C_SDA"
+		(shape bidirectional)
+		(at 33.02 185.42 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "dd233c17-72ee-54f2-8516-62bd993d7418")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 185.42 180) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(global_label "MPU_INT"
+		(shape bidirectional)
+		(at 33.02 195.58 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "a240a436-6952-560b-9e0f-082c2edff655")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 195.58 180) (hide yes) (effects (font (size 1.27 1.27)) (justify right)))
+	)
+	(label "BUZ_N"
+		(at 205.74 182.88 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "71f7186a-cef7-5bae-9a82-c3b20d254d21")
+	)
+	(label "BUZ_N"
+		(at 243.84 175.26 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "5ce90fd9-c900-5122-8273-c82c96691f6d")
+	)
+	(label "BUZ_N"
+		(at 228.6 198.12 90)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "7657fca2-ac4d-5202-8635-385417dadf30")
+	)
+	(label "BUZ_G"
+		(at 218.44 205.74 180)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "e88aa803-c728-5d81-9abc-df7a8336bee5")
+	)
+	(label "BUZ_G"
+		(at 190.5 210.82 270)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "1f67558a-91de-5a3e-a8d6-5e5d68482f01")
+	)
+	(label "BUZ_G"
+		(at 205.74 215.9 90)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "62e9620a-a7bb-59b3-8862-d9c3c6823265")
+	)
+	(global_label "BUZZER"
+		(shape bidirectional)
+		(at 190.5 200.66 90)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "1e1a972c-2b0b-55f1-bf3e-f1616af58a4d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 200.66 90) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+	)
+	(embedded_fonts no)
+)
