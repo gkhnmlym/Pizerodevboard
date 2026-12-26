@@ -4171,41 +4171,6 @@
 	(wire (pts (xy 55.88 45.72) (xy 55.88 48.26)) (stroke (width 0) (type default)) (uuid "35f3ae5c-bb79-5b09-be1b-118ef58c0ee6"))
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 120 125 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "cc711a56-0e00-5ff0-98c3-16693fec2a56")
-		(property "Reference" "H1"
-			(at 120 119.92 0)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "MountingHole"
-			(at 120 121.825 0)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 120 125 0)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Datasheet" ""
-			(at 120 125 0)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 120 125 0)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/ce7ddb07-82b0-5051-bac7-ad7265fcacb8" (reference "H1") (unit 1))))
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
 		(at 135 125 0)
 		(unit 1)
 		(body_style 1)
@@ -4273,41 +4238,6 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/ce7ddb07-82b0-5051-bac7-ad7265fcacb8" (reference "H3") (unit 1))))
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 165 125 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "33d79e84-2574-5605-9787-758eb6f33f7c")
-		(property "Reference" "H4"
-			(at 165 119.92 0)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "MountingHole"
-			(at 165 121.825 0)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 165 125 0)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Datasheet" ""
-			(at 165 125 0)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 165 125 0)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(instances (project "PizeroDevBoard" (path "/e6f134de-35c7-4007-bf73-e6f44918eabd/ce7ddb07-82b0-5051-bac7-ad7265fcacb8" (reference "H4") (unit 1))))
 	)
 	(label "VBUS_A"
 		(at 45.72 60.96 0)
