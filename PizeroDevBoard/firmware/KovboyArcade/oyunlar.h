@@ -1123,10 +1123,10 @@ static void splash() {
   spr(10, 36, 8, S_CACTUS, false); spr(110, 36, 8, S_CACTUS, true);
   spr(-20 + sT * 2, 36, 15, sT % 8 < 4 ? S_HORSE1 : S_HORSE2, false);
   ctext(1, "KOVBOY", 2); ctext(17, "ARCADE", 1);
-  if (sT % 20 < 12) ctext(54, "A YA BAS", 1);
+  if (sT % 20 < 12) ctext(54, "START'A BAS", 1);
   ledR = sT % 16 < 8; ledG = !ledR;
   if (sT > 80) sT = 2;
-  if (pA || pS) go(1);
+  if (pS) go(1);
 }
 static void menu() {
   if (pD) { cur = (cur + 1) % NG; sfx(1000, 20); }
@@ -1143,15 +1143,15 @@ static void menu() {
     text(4, y, NAMES[g], 1, c);
     if (isMpuGame(g)) text(104, y, "GYRO", 1, c);
   }
-  if (pA || pJ) openGame(cur);
+  if (pS || pA || pJ) openGame(cur);
 }
 static void info() {
   ctext(2, NAMES[cur], 1); line(0, 12, 127, 12, 1);
   ctext(18, HELP1[cur], 1); ctext(28, HELP2[cur], 1);
   if (isMpuGame(cur) && !hasMpu) ctext(40, "GYRO YOK: JOYSTICK", 1);
   else if (cur < NG - 1) { text(28, 40, "REKOR", 1, 1); num(66, 40, hi[cur], 1, 1); }
-  if (sT % 20 < 14) ctext(54, "A:BASLA B:GERI", 1);
-  if (pA && sT > 3) { gInit(cur); go(3); }
+  if (sT % 20 < 14) ctext(54, "START:BASLA B:GERI", 1);
+  if ((pS || pA) && sT > 3) { gInit(cur); go(3); }
   if (pB) go(1);
 }
 static void ending() {
@@ -1163,15 +1163,15 @@ static void ending() {
   ctext(7, newHi ? "YENI REKOR!" : "OYUN BITTI", 1);
   num(64 - numw(score), 20, score, 2, 1);
   text(34, 40, "REKOR", 1, 1); num(72, 40, hi[cur], 1, 1);
-  if (sT > 20) ctext(51, "A:TEKRAR B:MENU", 1);
+  if (sT > 20) ctext(51, "START:TEKRAR B:MENU", 1);
   if (newHi) ledG = sT % 10 < 5; else ledR = sT < 20;
-  if (sT > 20 && pA) { gInit(cur); go(3); }
-  if (sT > 20 && (pB || pS)) go(1);
+  if (sT > 20 && pS) { gInit(cur); go(3); }
+  if (sT > 20 && pB) go(1);
 }
 static void mola() {
   frame(14, 12, 100, 40, 1);
-  ctext(18, "MOLA", 1); ctext(30, "A: DEVAM", 1); ctext(40, "B: MENU", 1);
-  if (pA || pS) go(3);
+  ctext(18, "MOLA", 1); ctext(30, "START: DEVAM", 1); ctext(40, "B: MENU", 1);
+  if (pS) go(3);
   if (pB) go(1);
 }
 static void frameTick() {                 // saniyede 30 kez cagrilir
