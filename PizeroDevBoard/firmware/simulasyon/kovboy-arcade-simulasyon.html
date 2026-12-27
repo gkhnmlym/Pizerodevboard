@@ -110,6 +110,7 @@ const chr = (s, i) => i < s.length ? s.charCodeAt(i) : 0;
 let joyX = 0, joyY = 0;            
 let tiltX = 0, tiltY = 0;          
 let hasMpu = false;
+let tiltZero = false;             
 let btnA = false, btnB = false, btnS = false, btnJ = false;
 
 const fb = new Uint8Array(1024);                  
@@ -130,10 +131,16 @@ function absi(a) {a=Math.trunc(a); return a < 0 ? -a : a; }
 function absf(a) { return a < 0 ? -a : a; }
 function clampf(v,a,b) { return v < a ? a : (v > b ? b : v); }
 
-function joyDir() {                     
-  if (absi(joyX) < 45 && absi(joyY) < 45) return 0;
-  if (absi(joyX) > absi(joyY)) return joyX > 0 ? 2 : 4;
-  return joyY > 0 ? 3 : 1;
+let jDir = 0;
+function joyDir() { return jDir; }      
+function readDir() {                   
+  let ax = absi(joyX), ay = absi(joyY);
+  let lim = jDir == 0 ? 45 : 28;
+  if (ax < lim && ay < lim) { jDir = 0; return; }
+  if (jDir == 2 || jDir == 4) ax += 12;
+  if (jDir == 1 || jDir == 3) ay += 12;
+  if (ax > ay) jDir = joyX > 0 ? 2 : 4;
+  else jDir = joyY > 0 ? 3 : 1;
 }
 function steerX() { return hasMpu ? tiltX : joyX; }
 function steerY() { return hasMpu ? tiltY : joyY; }
@@ -141,7 +148,8 @@ function steerY() { return hasMpu ? tiltY : joyY; }
 function readEdges() {
   pA = btnA && !oA; pB = btnB && !oB; pS = btnS && !oS; pJ = btnJ && !oJ;
   oA = btnA; oB = btnB; oS = btnS; oJ = btnJ;
-  let d = joyDir();
+  readDir();
+  let d = jDir;
   pU = d == 1 && oDir != 1; pR = d == 2 && oDir != 2;
   pD = d == 3 && oDir != 3; pL = d == 4 && oDir != 4;
   oDir = d;
@@ -595,7 +603,7 @@ function mazeTick() {
     if (k == 69) { frame(x, y, 8, 8, 1); if (tk % 16 < 8) box(x + 2, y + 2, 4, 4, 1); }
   }
   box(toInt(mX) - 2, 8 + toInt(mY) - 2, 4, 4, 1);
-  if (c == 69 && ddx * ddx + ddy * ddy < 12) {
+  if (c == 69 && wait == 0 && !over && ddx * ddx + ddy * ddy < 12) {
     score += 20 + idiv(mTime, 60); level++; songWin(); ledG = true; mazeLevel();
   }
 }
@@ -845,7 +853,7 @@ function brickTick() {
 
 let gP = 28, gE = 28, gX = 64, gY = 34, gVX = 1.5, gVY = 0.6;
 function pongServe(d) {d=Math.trunc(d);
-  gX = 64; gY = 20 + rnd(30); gVX = (1.4 + score * 0.08) * d; gVY = rnd(2) == 0 ? 0.7 : -0.7; wait = 25;
+  gX = 64; gY = 20 + rnd(30); gVX = clampf(1.4 + score * 0.08, 1.4, 3.2) * d; gVY = rnd(2) == 0 ? 0.7 : -0.7; wait = 25;
 }
 function pongInit() { gP = 28; gE = 28; pongServe(1); }
 function pongTick() {
@@ -1061,6 +1069,7 @@ let newHi = false;
 function isMpuGame(g) {g=Math.trunc(g); return g >= 3 && g <= 5; }
 function gInit(g) {g=Math.trunc(g);
   score = 0; lives = 3; level = 1; over = false; wait = 0;
+  if (isMpuGame(g)) tiltZero = true;
   if (g == 0) duelInit(); else if (g == 1) bombInit(); else if (g == 2) flapInit();
   else if (g == 3) rodeoInit(); else if (g == 4) mazeLevel(); else if (g == 5) cartInit();
   else if (g == 6) shootInit(); else if (g == 7) runInit(); else if (g == 8) snakeInit();
@@ -1075,7 +1084,7 @@ function gTick(g) {g=Math.trunc(g);
   else if (g == 12) simonTick(); else if (g == 13) luckTick(); else testTick();
 }
 function go(s) {s=Math.trunc(s); scr = s; sT = 0; }
-function openGame(g) {g=Math.trunc(g); cur = g; go(2); sfx(1200, 50); }
+function openGame(g) {g=Math.trunc(g); cur = g; go(2); }
 
 function splash() {
   if (sT == 1) songIntro();
@@ -1089,11 +1098,11 @@ function splash() {
   if (pS) go(1);
 }
 function menu() {
-  if (pD) { cur = (cur + 1) % NG; sfx(1000, 20); }
-  if (pU) { cur = (cur + NG - 1) % NG; sfx(1000, 20); }
+  if (pD) { cur = (cur + 1) % NG; }
+  if (pU) { cur = (cur + NG - 1) % NG; }
   let d = joyDir();
   if (d == 0) sT = 0;
-  if (sT > 12 && sT % 4 == 0 && (d == 1 || d == 3)) { cur = (cur + (d == 3 ? 1 : NG - 1)) % NG; sfx(1000, 15); }
+  if (sT > 12 && sT % 4 == 0 && (d == 1 || d == 3)) { cur = (cur + (d == 3 ? 1 : NG - 1)) % NG; }
   box(0, 0, 128, 10, 1); text(4, 1, "OYUN SEC", 1, 0); num(98, 1, cur + 1, 1, 0); text(110, 1, "/", 1, 0); num(116, 1, NG, 1, 0);
   let top = maxi(0, mini(NG - 5, cur - 2));
   for (let i = 0; i < 5; i++) {

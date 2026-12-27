@@ -11,6 +11,7 @@ namespace ka {
 static int joyX = 0, joyY = 0;            // -100..100 (sag +, asagi +)
 static int tiltX = 0, tiltY = 0;          // -100..100 (sag +, asagi +)
 static bool hasMpu = false;
+static bool tiltZero = false;             // oyun istedi: su anki tutusu duz say
 static bool btnA = false, btnB = false, btnS = false, btnJ = false;
 // ---------------------------------------------------------------- CIKISLAR
 static uint8_t fb[1024];                  // SSD1306 sayfa duzeni
@@ -31,10 +32,16 @@ static int absi(int a) { return a < 0 ? -a : a; }
 static float absf(float a) { return a < 0 ? -a : a; }
 static float clampf(float v, float a, float b) { return v < a ? a : (v > b ? b : v); }
 
-static int joyDir() {                     // 0 yok 1 yukari 2 sag 3 asagi 4 sol
-  if (absi(joyX) < 45 && absi(joyY) < 45) return 0;
-  if (absi(joyX) > absi(joyY)) return joyX > 0 ? 2 : 4;
-  return joyY > 0 ? 3 : 1;
+static int jDir = 0;
+static int joyDir() { return jDir; }      // 0 yok 1 yukari 2 sag 3 asagi 4 sol
+static void readDir() {                   // esikte titreme cift adim yapmasin
+  int ax = absi(joyX), ay = absi(joyY);
+  int lim = jDir == 0 ? 45 : 28;
+  if (ax < lim && ay < lim) { jDir = 0; return; }
+  if (jDir == 2 || jDir == 4) ax += 12;
+  if (jDir == 1 || jDir == 3) ay += 12;
+  if (ax > ay) jDir = joyX > 0 ? 2 : 4;
+  else jDir = joyY > 0 ? 3 : 1;
 }
 static int steerX() { return hasMpu ? tiltX : joyX; }
 static int steerY() { return hasMpu ? tiltY : joyY; }
@@ -42,7 +49,8 @@ static int steerY() { return hasMpu ? tiltY : joyY; }
 static void readEdges() {
   pA = btnA && !oA; pB = btnB && !oB; pS = btnS && !oS; pJ = btnJ && !oJ;
   oA = btnA; oB = btnB; oS = btnS; oJ = btnJ;
-  int d = joyDir();
+  readDir();
+  int d = jDir;
   pU = d == 1 && oDir != 1; pR = d == 2 && oDir != 2;
   pD = d == 3 && oDir != 3; pL = d == 4 && oDir != 4;
   oDir = d;
@@ -634,7 +642,7 @@ static void mazeTick() {
     if (k == 69) { frame(x, y, 8, 8, 1); if (tk % 16 < 8) box(x + 2, y + 2, 4, 4, 1); }
   }
   box(toInt(mX) - 2, 8 + toInt(mY) - 2, 4, 4, 1);
-  if (c == 69 && ddx * ddx + ddy * ddy < 12) {
+  if (c == 69 && wait == 0 && !over && ddx * ddx + ddy * ddy < 12) {
     score += 20 + idiv(mTime, 60); level++; songWin(); ledG = true; mazeLevel();
   }
 }
@@ -884,7 +892,7 @@ static void brickTick() {
 // ================================================================ 11 SALOON PONG
 static float gP = 28, gE = 28, gX = 64, gY = 34, gVX = 1.5, gVY = 0.6;
 static void pongServe(int d) {
-  gX = 64; gY = 20 + rnd(30); gVX = (1.4 + score * 0.08) * d; gVY = rnd(2) == 0 ? 0.7 : -0.7; wait = 25;
+  gX = 64; gY = 20 + rnd(30); gVX = clampf(1.4 + score * 0.08, 1.4, 3.2) * d; gVY = rnd(2) == 0 ? 0.7 : -0.7; wait = 25;
 }
 static void pongInit() { gP = 28; gE = 28; pongServe(1); }
 static void pongTick() {
@@ -1101,6 +1109,7 @@ static bool newHi = false;
 static bool isMpuGame(int g) { return g >= 3 && g <= 5; }
 static void gInit(int g) {
   score = 0; lives = 3; level = 1; over = false; wait = 0;
+  if (isMpuGame(g)) tiltZero = true;
   if (g == 0) duelInit(); else if (g == 1) bombInit(); else if (g == 2) flapInit();
   else if (g == 3) rodeoInit(); else if (g == 4) mazeLevel(); else if (g == 5) cartInit();
   else if (g == 6) shootInit(); else if (g == 7) runInit(); else if (g == 8) snakeInit();
@@ -1115,7 +1124,7 @@ static void gTick(int g) {
   else if (g == 12) simonTick(); else if (g == 13) luckTick(); else testTick();
 }
 static void go(int s) { scr = s; sT = 0; }
-static void openGame(int g) { cur = g; go(2); sfx(1200, 50); }
+static void openGame(int g) { cur = g; go(2); }
 
 static void splash() {
   if (sT == 1) songIntro();
@@ -1129,11 +1138,11 @@ static void splash() {
   if (pS) go(1);
 }
 static void menu() {
-  if (pD) { cur = (cur + 1) % NG; sfx(1000, 20); }
-  if (pU) { cur = (cur + NG - 1) % NG; sfx(1000, 20); }
+  if (pD) { cur = (cur + 1) % NG; }
+  if (pU) { cur = (cur + NG - 1) % NG; }
   int d = joyDir();
   if (d == 0) sT = 0;
-  if (sT > 12 && sT % 4 == 0 && (d == 1 || d == 3)) { cur = (cur + (d == 3 ? 1 : NG - 1)) % NG; sfx(1000, 15); }
+  if (sT > 12 && sT % 4 == 0 && (d == 1 || d == 3)) { cur = (cur + (d == 3 ? 1 : NG - 1)) % NG; }
   box(0, 0, 128, 10, 1); text(4, 1, "OYUN SEC", 1, 0); num(98, 1, cur + 1, 1, 0); text(110, 1, "/", 1, 0); num(116, 1, NG, 1, 0);
   int top = maxi(0, mini(NG - 5, cur - 2));
   for (int i = 0; i < 5; i++) {
